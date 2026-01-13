@@ -2,11 +2,10 @@
 import os
 import csv
 import time
-from main import load_solomon_data, prepare_cvrp_data, BASE_DIR
-# 同时引进两个求解器
+from src.data_loader import load_solomon_data, prepare_cvrp_data
 from src.solver import solve_cvrp_model, solve_vrptw_model
 
-print(BASE_DIR)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 def run_scale_experiment():
     file_path = os.path.join(BASE_DIR, "data", "r105.txt")
